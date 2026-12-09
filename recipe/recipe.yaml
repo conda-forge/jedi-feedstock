@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.20.1
+  version: "0.20.2"
 
 package:
   name: jedi
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jedi/jedi-${{ version }}.tar.gz
-  sha256: 2f71208c3f9c1bca057c0e90d3f272aba44ace88fc4067d7587e9e069331b7e5
+  sha256: 51e9459f2384f89b4e5cf3da17f542bfaf83ff33291ff06ef675afdcbf2a8301
 
 build:
   number: 0
